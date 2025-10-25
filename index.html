@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png">
+    <title>Welgie Tattoo</title>
+</head>
+<body>
+    <nav>
+        <h2 class="logo">WELGIE <span>TATTOO</span></h2>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="portfolio.html">PORFOLIO</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="#about">ABOUT US</a></li>
+        </ul>
+    </nav>
+
+
+
+    <div class="title">
+        <h1>WELGIE <span>TATTOO</span></h1>
+        <p class="text"><em>"ink tells a story"</em></p>
+    </div>
+
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>ABOUT <span>US</span></h2>
+                <p>Welcome to Welgie Tattoo! I'm Welgie, a dedicated tattoo artist who turns stories into art.
+                    I value creativity, cleanliness, and professionalism — ensuring every client leaves with a tattoo
+                    they're proud to wear.
+                    <i>“Ink tells a story” — let me help you tell yours.</i>
+                </p>
+            </div>
+            <div class="about-img">
+                <img src="images/shop.jpg">
+            </div>
+        </div>
+    </section>
+    <section class="materials">
+        <div class="materials-content">
+            <h2>SHOP <span>CLEANLINESS</span> & MATERIAL <span>QUALITY</span></h2>
+            <p>We ensure that all tattoo procedures are done using sterile, high-quality materials to protect your skin
+                and maintain proper hygiene. Every needle, tube, and ink cap is single-use and disposable, guaranteeing
+                that each client receives a completely fresh setup.</p>
+
+            <p>We also use medical-grade gloves, antibacterial soap, and dermatologist-approved aftercare products to
+                prevent infection and promote faster healing. Maintaining a clean environment and using top-quality
+                materials is our priority — because your safety and your tattoo's perfection matter most.</p>
+        </div>
+
+        <div class="slider">
+            <img src="images/material1.jpg" class="slide active">
+            <img src="images/material2.jpg" class="slide">
+            <img src="images/material3.jpg" class="slide">
+
+            <button class="prev" onclick="changeSlide(-1)">❮</button>
+            <button class="next" onclick="changeSlide(1)">❯</button>
+        </div>
+        <script>
+
+            let currentSlide = 0;
+            const slides = document.querySelectorAll('.slide');
+
+            function changeSlide(direction) {
+                slides[currentSlide].classList.remove('active');
+                currentSlide = (currentSlide + direction + slides.length) % slides.length;
+                slides[currentSlide].classList.add('active');
+            }
+        </script>
+    </section>
+
+
+</body>
+
+
+<footer class="footer">
+    <div class="footer-content">
+        <p>© 2025 Welgie Tattoo Studio | Brgy. Guadalupe, Cebu City | 0946 828 9694</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="images/facebook.png">
+            </a>
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="images/instagram.png">
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank">
+                <img src="images/tik-tok.png">
+            </a>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
